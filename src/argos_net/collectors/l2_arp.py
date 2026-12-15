@@ -1,0 +1,1 @@
+# Coleta Camada 2 (ARP broadcast -> IP + MAC)

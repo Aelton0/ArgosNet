@@ -1,0 +1,1 @@
+# Compara snapshot atual vs. anterior
