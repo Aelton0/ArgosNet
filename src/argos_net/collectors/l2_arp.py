@@ -1,5 +1,5 @@
 # Coleta Camada 2 (ARP broadcast -> IP + MAC)
-from scapy.app import ARP, Ether, srp
+from scapy.all import ARP, Ether, srp
 
 from argos_net.models import Device
 
